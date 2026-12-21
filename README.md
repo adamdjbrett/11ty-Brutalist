@@ -11,8 +11,8 @@ Need Help or have project ?? Contact Me
 
 How to:
 
-- Change web config in to `_data/metadata.yaml`
-- Change home page `content/index.md`
+- Change web config in to `src/_data/metadata.yaml`
+- Change home page `src/index.md`
 - Display Popular Post `use tags: - popular` on your blog post.
 
 Need Help or have project ?? Contact Me
